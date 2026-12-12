@@ -116,18 +116,6 @@
   </div>
 </section>
 
-<!-- ===== GUESTBOOK (nothing is sent or saved) ===== -->
-<section id="wishes">
-  <div class="wrap rv">
-    <h2>Duaein aur Paighaam</h2>
-    <p><em>Apni Dua Likh Dein</em></p><svg class="garland" viewBox="0 0 320 56" aria-hidden="true"><use href="#garland"/></svg>
-    <p>Your heartfelt duas are the most beautiful gift you can share with us.</p>
-    <textarea id="wish" aria-label="Your dua or wedding wish" placeholder="Write your dua here"></textarea>
-    <button id="copy" class="btn" type="button">Copy my dua</button>
-    <p class="note" id="note" role="status">Your message isn’t sent or saved here. Copy it and send it to the family yourself.</p>
-  </div>
-</section>
-
 <!-- ===== CLOSING ===== -->
 <section class="closing">
   <svg class="flora tl" viewBox="0 0 200 200" aria-hidden="true"><use href="#spray"/></svg><svg class="flora br" viewBox="0 0 200 200" aria-hidden="true"><use href="#spray"/></svg>
@@ -195,16 +183,6 @@ view.addEventListener('click', () => {
   $('h1').focus({ preventScroll: true });
   watch();
 }, { once: true });
-
-/* ===== COPY DUA ===== */
-$('#copy').addEventListener('click', async () => {
-  const box = $('#wish'), note = $('#note');
-  if (!box.value.trim()) { note.textContent = 'Write your dua first, then copy it.'; box.focus(); return; }
-  let ok = false;
-  try { await navigator.clipboard.writeText(box.value); ok = true; }
-  catch (e) { box.select(); ok = document.execCommand('copy'); }
-  note.textContent = ok ? 'Copied. Paste it into a message to the family.' : 'Press and hold the text to copy it.';
-});
 
 /* ===== PARALLAX + FALLING PETALS ===== */
 if (!calm) {
