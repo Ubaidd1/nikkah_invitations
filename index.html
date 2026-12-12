@@ -6,8 +6,6 @@
 <title>Nikkah Invitation | Two Blessed Unions</title>
 <meta property="og:title" content="Nikkah Invitation: Two Blessed Unions">
 <meta property="og:description" content="12 and 14 March 2027 at 7:00 PM, In Sha Allah">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,500;1,400&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="css/styles.css">
@@ -22,6 +20,15 @@
 <g fill="#A8C3B0" stroke="#456B5A" stroke-width=".8"><use href="#leaf" transform="translate(125 150) rotate(30)"/><use href="#leaf" transform="translate(100 130) rotate(-10)"/><use href="#leaf" transform="translate(130 45) rotate(25)"/><use href="#leaf" transform="translate(165 30) rotate(-40)"/><use href="#leaf" transform="translate(90 20) rotate(-110)"/><use href="#leaf" transform="translate(35 140) rotate(-120)"/><use href="#leaf" transform="translate(40 155) rotate(20)"/></g>
 <use href="#rose" transform="translate(68 72) scale(1.3)"/><use href="#bud" transform="translate(120 52) scale(.7)"/><use href="#bud" transform="translate(48 130) scale(.6)"/><use href="#rose" transform="translate(190 28) scale(.45)"/></symbol>
 <symbol id="garland" viewBox="0 0 320 56"><path d="M10 28Q85 4 160 28T310 28" fill="none" stroke="#456B5A"/><g fill="#A8C3B0" stroke="#456B5A" stroke-width=".7"><use href="#leaf" transform="translate(60 17) rotate(-35)"/><use href="#leaf" transform="translate(95 17) rotate(40) scale(.8)"/><use href="#leaf" transform="translate(225 39) rotate(145)"/><use href="#leaf" transform="translate(260 39) rotate(-40) scale(.8)"/></g><use href="#bud" transform="translate(122 24) scale(.35)"/><use href="#bud" transform="translate(198 32) scale(.35)"/><use href="#rose" transform="translate(160 28) scale(.66)"/></symbol>
+</svg>
+
+<svg class="svg-defs" width="0" height="0" aria-hidden="true">
+<radialGradient id="gl" cx=".35" cy=".3"><stop stop-color="#ffd978"/><stop offset="1" stop-color="#d98a1f"/></radialGradient>
+<radialGradient id="gj" cx=".35" cy=".3"><stop stop-color="#b5653a"/><stop offset="1" stop-color="#57210f"/></radialGradient>
+<symbol id="laddoo" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="url(#gl)"/><path d="M10 14h1M18 8h1M27 13h1M14 24h1M24 22h1M30 27h1M19 31h1" stroke="#fff0b8" stroke-width="3" stroke-linecap="round"/><path d="M17 16l5-3" stroke="#6f9a4a" stroke-width="3"/></symbol>
+<symbol id="jamun" viewBox="0 0 40 40"><path d="M3 25h34l-6 11H9Z" fill="#fff" stroke="#D4AF73"/><circle cx="20" cy="19" r="14" fill="url(#gj)"/><circle cx="15" cy="14" r="3" fill="#fff5"/></symbol>
+<symbol id="barfi" viewBox="0 0 40 40"><path d="M2 18L20 8l18 10-18 10Z" fill="#eef1f0" stroke="#c9c2ae"/><path d="M2 18v8l18 10V28ZM38 18v8L20 36V28Z" fill="#eadbb6"/><path d="M15 18l4-2M22 20l4-2" stroke="#6f9a4a" stroke-width="2.5"/></symbol>
+<symbol id="date" viewBox="0 0 40 40"><ellipse cx="20" cy="20" rx="17" ry="10" fill="url(#gj)"/><path d="M8 18q12-6 24 0M10 24q10 4 20 0" fill="none" stroke="#e0a070" opacity=".6"/></symbol>
 </svg>
 
 <!-- ===== LOADER + ENVELOPE ===== -->
@@ -45,7 +52,7 @@
     <span class="flap"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path fill="#b5d5df" d="M0 0H100L56 92Q50 100 44 92Z"/></svg><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path fill="#bdd2c3" d="M0 100H100L56 8Q50 0 44 8Z"/></svg></span>
     <span class="seal" aria-hidden="true"><i></i><i></i><svg class="stamp-flower" viewBox="-50 -50 100 100"><use href="#rose"/></svg></span>
   </button>
-  <p>Tap to Open</p>
+  <p class="intro-hint">Tap to Open</p>
   <button id="view" class="btn" type="button">View the Invitations</button>
 </div>
 <canvas id="sky" aria-hidden="true"></canvas>
@@ -105,6 +112,17 @@
   </div>
 </section>
 
+<!-- ===== NIKKAH BIDH (sample ideas: edit titles and text freely) ===== -->
+<section id="bidh">
+  <div class="wrap rv"><h2>Nikkah Bidh — Mithaas Bhari Khushiyan</h2>
+    <p><em>A little sweetness, a token of love, and blessings shared with everyone on our special day.</em></p>
+    <svg class="garland" viewBox="0 0 320 56" aria-hidden="true"><use href="#garland"/></svg>
+    <p>In many Pakistani families, sweets, dried dates and mishri are shared once the Nikkah is complete, a simple gesture of happiness, love and celebration.</p>
+    <div class="gallery"><figure class="favor s"><svg viewBox="0 0 200 150" role="img" aria-label="Illustration: Mithai thaal"><ellipse cx="100" cy="100" rx="90" ry="40" fill="#D4AF73"/><ellipse cx="100" cy="96" rx="80" ry="33" fill="#f6e7c1" stroke="#a98243"/><use href="#barfi" x="38" y="72" width="40" height="40"/><use href="#barfi" x="122" y="72" width="40" height="40"/><use href="#laddoo" x="68" y="60" width="40" height="40"/><use href="#laddoo" x="92" y="60" width="40" height="40"/><use href="#laddoo" x="80" y="40" width="40" height="40"/><use href="#jamun" x="54" y="88" width="40" height="40"/><use href="#jamun" x="82" y="92" width="40" height="40"/><use href="#jamun" x="110" y="88" width="40" height="40"/><use href="#spray" x="-8" y="-8" width="70" height="70"/></svg><figcaption><b>Mithai thaal</b>Laddoo, barfi and gulab jamun</figcaption></figure><figure class="favor s"><svg viewBox="0 0 200 150" role="img" aria-label="Illustration: Favor box"><path d="M45 62h110v70H45Z" fill="#dbe8de" stroke="#D4AF73" stroke-width="2"/><path d="M38 46h124v20H38Z" fill="#FAFCFB" stroke="#D4AF73" stroke-width="2"/><path d="M92 46h16v86H92Z" fill="#456B5A"/><path d="M100 46C70 10 55 45 100 46C145 45 130 10 100 46Z" fill="#A8C3B0" stroke="#456B5A" stroke-width="2"/><path d="M100 46q20 20 32 40" fill="none" stroke="#a98243"/><path d="M118 82h48v26h-48l-9-13Z" fill="#F5F0E7" stroke="#a98243"/><text x="140" y="99" font-size="10" text-anchor="middle" fill="#294B3C" font-style="italic">With Duas</text><use href="#spray" x="-8" y="-8" width="70" height="70"/></svg><figcaption><b>Favor box</b>Ribbon and a personal tag</figcaption></figure><figure class="favor s"><svg viewBox="0 0 200 150" role="img" aria-label="Illustration: Potli pouch"><path d="M78 55C35 90 40 138 100 138S165 90 122 55Z" fill="#C7E0E8" stroke="#a98243" stroke-width="2"/><path d="M78 55L66 24q17 12 34-2 17 14 34 2l-12 31Z" fill="#dcebf0" stroke="#a98243" stroke-width="2"/><path d="M75 57q25 10 50 0M100 61l-14 28M100 61l16 30" fill="none" stroke="#456B5A" stroke-width="4"/><use href="#rose" transform="translate(100 108) scale(.5)"/><use href="#spray" x="-8" y="-8" width="70" height="70"/></svg><figcaption><b>Potli pouch</b>Soft fabric with a ribbon tie</figcaption></figure><figure class="favor s"><svg viewBox="0 0 200 150" role="img" aria-label="Illustration: Chuaray and mishri"><path d="M28 78h144q-10 58-72 58T28 78Z" fill="#A8C3B0" stroke="#456B5A"/><ellipse cx="100" cy="78" rx="72" ry="18" fill="#F5F0E7" stroke="#D4AF73" stroke-width="3"/><use href="#date" x="42" y="50" width="44" height="44"/><use href="#date" x="76" y="44" width="44" height="44"/><use href="#date" x="112" y="50" width="44" height="44"/><use href="#date" x="60" y="62" width="44" height="44"/><use href="#date" x="96" y="60" width="44" height="44"/><path d="M138 68l10-9 9 8-7 11ZM48 76l8-7 8 8-9 7Z" fill="#fff" stroke="#9fc3d0"/><use href="#spray" x="-8" y="-8" width="70" height="70"/></svg><figcaption><b>Chuaray and mishri</b>The classic Nikkah bidh</figcaption></figure></div>
+    <p class="sample">Sample ideas for illustration. The final favors are the family’s choice.</p>
+  </div>
+</section>
+
 <!-- ===== DUA ===== -->
 <section id="duas">
   <svg class="flora tl" viewBox="0 0 200 200" aria-hidden="true"><use href="#spray"/></svg><svg class="flora br" viewBox="0 0 200 200" aria-hidden="true"><use href="#spray"/></svg>
@@ -114,6 +132,19 @@
     <p>“May Allah bless you both, shower His blessings upon you, and unite you in goodness.”</p><br>
     <p><em>May these new beginnings be filled with mercy, understanding, patience, happiness, and endless blessings.</em></p>
   </div>
+</section>
+
+<!-- ===== SIGNATURE BOARD ===== -->
+<section id="signboard">
+  <div class="wrap rv"><div class="board">
+    <svg class="corner top" viewBox="0 0 200 200" aria-hidden="true"><use href="#spray"/></svg><svg class="corner" viewBox="0 0 200 200" aria-hidden="true"><use href="#spray"/></svg>
+    <h2>Be a Part of Our Beautiful Beginning</h2>
+    <svg class="garland" viewBox="0 0 320 56" aria-hidden="true"><use href="#garland"/></svg>
+    <ul id="signs"></ul>
+    <p id="empty"><em>Your signature could be the first.</em></p>
+    <button id="open-sign" class="btn" type="button">Sign the Nikkah Board</button>
+    <p class="sample" id="scope">Local only: signatures are saved in this browser on this device. Other guests and the family can’t see them from their own phones.</p>
+  </div></div>
 </section>
 
 <!-- ===== CLOSING ===== -->
@@ -126,6 +157,19 @@
   </div>
 </section>
 </main>
+
+<dialog id="signer" aria-labelledby="sign-title">
+  <form id="sign-form" novalidate>
+    <h2 id="sign-title">Sign the Nikkah Board</h2>
+    <label>Your name<input id="guest" maxlength="40" autocomplete="name"></label>
+    <p>Your signature (finger, mouse or stylus)</p>
+    <canvas id="pad" role="img" aria-label="Signature drawing area"></canvas>
+    <div class="row"><button type="button" class="btn" id="undo">Undo</button><button type="button" class="btn" id="clear">Clear</button></div>
+    <label>A short dua (optional)<input id="dua" maxlength="120"></label>
+    <p id="sign-note" role="alert"></p>
+    <div class="row"><button type="button" class="btn" id="cancel">Close</button><button class="btn solid">Submit Signature</button></div>
+  </form>
+</dialog>
 
 <script>
 const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
@@ -183,6 +227,72 @@ view.addEventListener('click', () => {
   $('h1').focus({ preventScroll: true });
   watch();
 }, { once: true });
+
+/* ===== SIGNATURE BOARD (localStorage: this device only) ===== */
+const signer = $('#signer'), pad = $('#pad'), KEY = 'nikkah-signatures';
+let strokes = [], drawing = null, entries = [];
+try { const saved = JSON.parse(localStorage.getItem(KEY)); if (Array.isArray(saved)) entries = saved; } catch (e) {}
+
+function paint(canvas) {
+  const x = canvas.getContext('2d'), w = canvas.width, h = canvas.height;
+  x.clearRect(0, 0, w, h);
+  x.strokeStyle = x.fillStyle = '#294B3C';
+  x.lineWidth = w / 220; x.lineCap = x.lineJoin = 'round';
+  strokes.forEach(s => {
+    x.beginPath();
+    if (s.length === 1) { x.arc(s[0][0] * w, s[0][1] * h, x.lineWidth / 2, 0, 7); x.fill(); return; }
+    s.forEach(([px, py], i) => i ? x.lineTo(px * w, py * h) : x.moveTo(px * w, py * h));
+    x.stroke();
+  });
+}
+function fit() {
+  if (!signer.open) return;
+  const r = devicePixelRatio || 1;
+  pad.width = pad.clientWidth * r; pad.height = pad.clientHeight * r;
+  paint(pad);
+}
+const point = e => { const r = pad.getBoundingClientRect(); return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height]; };
+pad.addEventListener('pointerdown', e => {
+  if (drawing || e.button > 0) return;
+  e.preventDefault(); pad.setPointerCapture(e.pointerId); $('#sign-note').textContent = '';
+  drawing = { id: e.pointerId, line: [point(e)] };
+  strokes.push(drawing.line); paint(pad);
+});
+pad.addEventListener('pointermove', e => { if (drawing && drawing.id === e.pointerId) { drawing.line.push(point(e)); paint(pad); } });
+['pointerup', 'pointercancel', 'lostpointercapture'].forEach(n => pad.addEventListener(n, () => drawing = null));
+addEventListener('resize', fit);
+
+function render() {
+  $('#signs').replaceChildren(...entries.map(s => {
+    const li = document.createElement('li'), img = new Image(), name = document.createElement('b'), dua = document.createElement('em');
+    img.src = s.sign; img.alt = 'Signature of ' + s.name;
+    name.textContent = s.name; dua.textContent = s.dua;
+    li.append(img, name, dua);
+    return li;
+  }));
+  $('#empty').hidden = entries.length > 0;
+}
+render();
+
+$('#open-sign').addEventListener('click', () => { signer.showModal(); document.body.classList.add('locked'); fit(); });
+signer.addEventListener('close', () => document.body.classList.remove('locked'));
+$('#cancel').addEventListener('click', () => signer.close());
+$('#undo').addEventListener('click', () => { strokes.pop(); paint(pad); });
+$('#clear').addEventListener('click', () => { strokes = []; paint(pad); });
+$('#sign-form').addEventListener('submit', e => {
+  e.preventDefault();
+  const name = $('#guest').value.trim();
+  if (!name || !strokes.length) { $('#sign-note').textContent = 'Please add your name and signature.'; return; }
+  const small = document.createElement('canvas');
+  small.width = 440; small.height = Math.round(440 * pad.height / pad.width);
+  paint(small);
+  entries.unshift({ name, dua: $('#dua').value.trim(), sign: small.toDataURL() });
+  let saved = true;
+  try { localStorage.setItem(KEY, JSON.stringify(entries)); } catch (err) { saved = false; }
+  if (!saved) $('#scope').textContent = 'This browser blocked saving, so signatures will disappear when the page is closed.';
+  render(); strokes = []; e.target.reset(); $('#sign-note').textContent = '';
+  signer.close();
+});
 
 /* ===== PARALLAX + FALLING PETALS ===== */
 if (!calm) {

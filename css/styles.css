@@ -10,7 +10,7 @@ body.locked{overflow:hidden}
 h1,h2,.serif{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.2}
 h2{font-size:clamp(1.8rem,7vw,2.6rem)}
 em,.serif.soft{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.3rem}
-.ar{font-family:Amiri,serif;line-height:2;font-size:clamp(1.6rem,6vw,2.3rem);direction:rtl;unicode-bidi:isolate;font-kerning:normal;text-rendering:optimizeLegibility}
+.ar{font-family:Amiri,serif;line-height:2;font-size:clamp(1.6rem,6vw,2.3rem)}
 .gold{color:var(--goldink)}
 
 /* ===== SECTIONS + BOTANICALS ===== */
@@ -63,6 +63,36 @@ h1{font:600 clamp(3rem,13vw,5.5rem)/1.05 'Cormorant Garamond',serif;margin:14px 
 .panel:nth-child(2){background:#dbe8de}
 @media(min-width:600px){.dates{grid-template-columns:1fr 1fr}}
 
+/* ===== NIKKAH BIDH ===== */
+.gallery{display:grid;gap:20px;margin-top:28px}
+@media(min-width:520px){.gallery{grid-template-columns:1fr 1fr}}
+.favor{background:var(--white);border:1px solid var(--gold);border-radius:100px 100px 16px 16px;padding:14px 12px 18px;box-shadow:0 14px 30px #294b3c1f}
+.favor svg{display:block;width:100%;transition:scale .5s}
+.favor b{display:block;font:700 1.35rem 'Cormorant Garamond',serif}
+.favor figcaption{font-size:.85rem}
+@media(hover:hover){.favor:hover svg{scale:1.07}}
+.sample{font-size:.8rem;margin-top:18px}
+
+/* ===== SIGNATURE BOARD ===== */
+.board{position:relative;padding:72px 20px 68px;background:var(--paper),linear-gradient(160deg,#EFF7F8,#F5F0E7 55%,#d3e2d8);border:10px solid #A8C3B0;outline:2px solid var(--gold);border-radius:24px;box-shadow:inset 0 0 0 2px var(--gold),0 24px 50px #294b3c33}
+.board>:not(.corner){position:relative}
+.board .corner{width:70px;height:70px}
+.board h2{font-size:clamp(1.6rem,6vw,2.2rem)}
+#signs{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px;max-height:420px;overflow:auto;margin-bottom:18px}
+#signs li{background:var(--white);border:1px solid var(--gold);border-radius:12px;padding:10px;overflow-wrap:anywhere}
+#signs img{display:block;width:100%}
+#signs b,#signs em{display:block}
+#signs em{font-size:1rem}
+#signer{width:100%;height:100%;max-width:none;max-height:none;border:0;padding:24px 18px calc(24px + env(safe-area-inset-bottom));overflow:auto;background:linear-gradient(160deg,#EFF7F8,#DCEFF4);color:var(--deep);text-align:center}
+#signer form{max-width:600px;margin:auto}
+#signer h2{font-size:1.7rem;margin-bottom:10px}
+#signer label{display:block;margin-top:12px}
+#signer input{display:block;width:100%;margin-top:4px;padding:11px 14px;font:1rem Inter,sans-serif;border:1px solid var(--gold);border-radius:12px;background:var(--white);color:var(--deep)}
+#pad{display:block;width:100%;height:clamp(160px,32vh,260px);background:var(--white);border:2px dashed var(--green);border-radius:14px;touch-action:none;cursor:crosshair}
+.row{display:flex;justify-content:center;gap:12px;margin-top:12px}
+.btn.solid{background:var(--green);color:var(--white)}
+#sign-note{min-height:1.7em;color:#8a2f2f}
+
 /* ===== CLOSING ===== */
 .closing{background:linear-gradient(var(--pale),var(--ice) 45%,var(--sage))}
 
@@ -82,10 +112,10 @@ h1{font:600 clamp(3rem,13vw,5.5rem)/1.05 'Cormorant Garamond',serif;margin:14px 
 #loader{position:absolute;inset:0;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:radial-gradient(circle,var(--white),var(--ice) 70%);transition:opacity .7s,visibility .7s}
 .ready #loader{opacity:0;visibility:hidden}
 #loader>svg:not(.flora){width:120px;height:120px;fill:none;stroke:var(--goldink);animation:pop 1.1s both}
-#loader .ar{animation:fade-in 1s .5s both}
+#loader .ar{animation:pop 1s .5s both}
 .bar{width:180px;height:2px;background:var(--blue)}
 .bar i{display:block;height:100%;background:var(--green);transform-origin:left;animation:fill 2.2s both}
-@keyframes pop{from{opacity:0;scale:.7}}@keyframes fade-in{from{opacity:0}to{opacity:1}}@keyframes fill{from{scale:0 1}}
+@keyframes pop{from{opacity:0;scale:.7}}@keyframes fill{from{scale:0 1}}
 .copy,.intro-hint{position:relative;opacity:0;transition:opacity .7s .2s}
 .ready .copy,.ready .intro-hint{opacity:1}
 .ready .copy.hide,#env.open~.intro-hint{opacity:0;transition-delay:0s}
@@ -119,18 +149,18 @@ h1{font:600 clamp(3rem,13vw,5.5rem)/1.05 'Cormorant Garamond',serif;margin:14px 
 .flap svg{backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .flap svg+svg{transform:rotateX(180deg)}
 .open .flap{transform:rotateX(180deg);z-index:0}
-.seal{left:calc(50% - 36px);top:calc(58% - 36px);width:72px;height:72px;z-index:4;border-radius:50%;filter:drop-shadow(0 4px 6px #294b3c55);animation:beat 2.6s infinite}
-.seal i{position:absolute;inset:0;display:block;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fbedca,#D4AF73 55%,#a07f43);box-shadow:inset 0 0 0 4px #e8cd96,inset 0 0 0 5px #7d5f2c,inset 0 0 0 9px #e2c386,inset 0 0 0 10px #fff6;clip-path:polygon(0 0,54% 0,44% 30%,56% 52%,45% 74%,52% 100%,0 100%);transition:transform .7s,opacity .7s}
+.seal{left:calc(50% - 36px);top:calc(58% - 36px);width:72px;height:72px;z-index:4;animation:beat 2.6s infinite}
+.seal i{position:absolute;inset:0;display:grid;place-items:center;border-radius:50%;font:normal 2rem Amiri,serif;color:#4d3713;background:radial-gradient(circle at 35% 30%,#fbedca,#D4AF73 55%,#a07f43);box-shadow:inset 0 0 0 4px #e8cd96,inset 0 0 0 5px #7d5f2c,inset 0 0 0 9px #e2c386,inset 0 0 0 10px #fff6,0 4px 10px #294b3c55;clip-path:polygon(0 0,54% 0,44% 30%,56% 52%,45% 74%,52% 100%,0 100%);transition:transform .7s,opacity .7s}
 .seal i+i{clip-path:polygon(54% 0,100% 0,100% 100%,52% 100%,45% 74%,56% 52%,44% 30%)}
-#env .seal svg.stamp-flower{position:absolute;inset:18%;width:64%;height:64%;z-index:5;stroke:#7d5f2c;stroke-width:1.6;filter:sepia(.7) saturate(.8);pointer-events:none;transition:transform .7s,opacity .7s}
+#env .seal svg.stamp-flower{position:absolute;inset:18%;width:64%;height:64%;z-index:5;stroke:#7d5f2c;pointer-events:none;transition:.7s}
+.open .seal .stamp-flower{opacity:0}
 @keyframes beat{50%{scale:1.07}}
 .open .seal{animation:none}
 .open .seal i{transform:translate(-30px,35px) rotate(-30deg);opacity:0}
 .open .seal i+i{transform:translate(30px,45px) rotate(35deg)}
-.open .seal .stamp-flower{transform:scale(.7) rotate(18deg);opacity:0}
 #view{position:absolute;bottom:calc(30px + env(safe-area-inset-bottom));z-index:6;opacity:0;visibility:hidden;transition:.8s}
 #view.show{opacity:1;visibility:visible}
 @media(max-height:500px){#view{bottom:6px}#env .letter{--w:250px}#env .letter .deco{display:none}#env.focus>.letter{left:-30%;right:-30%;top:-64%}}
-canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:25}
+#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:25}
 #intro.gone~canvas{opacity:.5}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}canvas,#loader{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}#sky,#loader{display:none}}
